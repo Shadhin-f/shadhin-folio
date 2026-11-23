@@ -1,12 +1,27 @@
 {
-  "generatedAt": "2026-11-16T04:22:18.460Z",
+  "generatedAt": "2026-11-23T05:17:23.108Z",
   "projects": [
+    {
+      "name": "paperwriter-site",
+      "displayName": "paperwriter-site",
+      "url": "https://github.com/Shadhin-f/paperwriter-site",
+      "date": "2026-11",
+      "description": "Landing page and setup guide for PaperWriter, the open-source LaTeX studio for writing papers together.",
+      "tools": [
+        "CSS"
+      ],
+      "experience": null,
+      "tags": [
+        "CSS"
+      ],
+      "createdAt": "2026-11-21T13:29:48Z"
+    },
     {
       "name": "paperwriter",
       "displayName": "paperwriter",
       "url": "https://github.com/Shadhin-f/paperwriter",
       "date": "2026-10",
-      "description": "No description provided.",
+      "description": "Open-source LaTeX studio you host yourself: live PDF, visual editor, AI co-author and real-time co-editing with invite codes.",
       "tools": [
         "JavaScript"
       ],
